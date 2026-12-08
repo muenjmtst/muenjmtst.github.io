@@ -1,3 +1,4 @@
 variants/
 *.pdf
 .DS_Store
+!David_Sebelev_Resume.pdf
