@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>David Sebelev</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f6fc;
+      --fg: #0c1a3d;
+      --body: #34446a;
+      --dim: #8391b2;
+      --line: #dde4f2;
+      --ul: #b7c5e6;
+      --accent: #2b5cd6;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #060b19; --fg: #e4ecff; --body: #a7b6d6; --dim: #5d6c90; --line: #141f3a; --ul: #2c3f6e; --accent: #7aa2ff; }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--body);
+      font: 15px/1.7 Inter, -apple-system, "Helvetica Neue", sans-serif;
+      -webkit-font-smoothing: antialiased;
+      font-feature-settings: "cv11", "ss01";
+    }
+    a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--ul); text-underline-offset: 4px; text-decoration-thickness: 1px; transition: text-decoration-color .15s; }
+    a:hover { color: var(--accent); text-decoration-color: var(--accent); }
+    main { max-width: 560px; margin: 0 auto; padding: 120px 24px 96px; }
+
+    header h1 { font-size: 15px; font-weight: 500; color: var(--fg); }
+    header p { color: var(--dim); }
+
+    section { margin-top: 56px; }
+    h2 { font-size: 15px; font-weight: 400; color: var(--dim); margin-bottom: 16px; }
+    .intro p + p { margin-top: 14px; }
+
+    .list { list-style: none; }
+    .list li { display: flex; justify-content: space-between; gap: 24px; padding: 2px 0; }
+    .list li .r { color: var(--dim); white-space: nowrap; font-variant-numeric: tabular-nums; }
+
+    .project + .project { margin-top: 22px; }
+    .project .top { display: flex; justify-content: space-between; gap: 24px; }
+    .project .top .r { color: var(--dim); font-variant-numeric: tabular-nums; }
+    .project p { margin-top: 4px; }
+    .project .stack { color: var(--dim); font-size: 13px; margin-top: 4px; }
+
+    .links { display: flex; flex-wrap: wrap; gap: 6px 28px; }
+
+    footer { margin-top: 96px; color: var(--dim); font-size: 13px; }
+
+    @media (max-width: 560px) { main { padding-top: 72px; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>David Sebelev</h1>
+      <p>ML/AI engineer · 20 · Almaty</p>
+    </header>
+
+    <section class="intro">
+      <p>I build machine learning models and ship them as something people can use: from exploratory analysis and feature engineering to a validated model behind an API.</p>
+      <p>I study Information Systems at <a href="https://kbtu.edu.kz" target="_blank" rel="noopener">KBTU</a> and I'm looking for an internship or junior role in ML.</p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <div class="top"><a href="https://github.com/muenjmtst/ufc-fight-predictor" target="_blank" rel="noopener">UFC Fight Predictor</a><span class="r">Done</span></div>
+        <p>Predicts fight winners from fighter-stat differences. Chronological validation, tuned threshold, FastAPI endpoint in Docker.</p>
+        <div class="stack">Python, scikit-learn, FastAPI, Docker, MLflow</div>
+      </div>
+      <div class="project">
+        <div class="top"><a href="https://github.com/muenjmtst/business-location-ai" target="_blank" rel="noopener">Business Location AI</a><span class="r">In progress</span></div>
+        <p>Scores candidate sites for a new business in Almaty by their distance to nearby competitors.</p>
+        <div class="stack">Python, GeoPandas</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Stack</h2>
+      <ul class="list">
+        <li><span>Python, C++, Java, SQL</span><span class="r">Languages</span></li>
+        <li><span>scikit-learn, pandas, NumPy, GeoPandas, MLflow</span><span class="r">ML</span></li>
+        <li><span>FastAPI, Django, DRF</span><span class="r">Backend</span></li>
+        <li><span>Docker, Git, Jupyter</span><span class="r">Tools</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <ul class="list">
+        <li><span>BSc Information Systems, KBTU</span><span class="r">2024 – 2028</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p class="links">
+        <a href="mailto:david.sebelev@gmail.com">Email</a>
+        <a href="https://t.me/muenjmtst" target="_blank" rel="noopener">Telegram</a>
+        <a href="https://github.com/muenjmtst" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/david-sebelev-87483339a/" target="_blank" rel="noopener">LinkedIn</a>
+      </p>
+    </section>
+
+    <footer>Russian · Kazakh · English</footer>
+  </main>
+</body>
+</html>
